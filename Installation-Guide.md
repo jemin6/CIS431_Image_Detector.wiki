@@ -10,16 +10,16 @@
 
 `$ brew install cmake`
 
-'$ git clone https://github.com/Itseez/opencv.git && cd opencv'
+`$ git clone https://github.com/Itseez/opencv.git && cd opencv`
 
-'$ mkdir build'
+`$ mkdir build`
 
-'$ cd build'
+`$ cd build`
 
-'$ cmake -G "Unix Makefiles" ..'
+`$ cmake -G "Unix Makefiles" ..`
 
-'$ make -j8'
+`$ make -j8`
 
-'$ sudo make install'
+`$ sudo make install`
 
 If you have any problem installing let us know! 
