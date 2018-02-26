@@ -18,7 +18,13 @@
 
 `$ git clone https://github.com/Itseez/opencv_contrib`
 
-`$ cd opencv`
+> We only need tracking for this project, so just mv tracking from opencv_contrib dir
+
+`$ cd opencv_contrib/modules`
+
+`$ mv tracking/ ../../opencv/modules/`
+
+`$ cd ../../opencv`
 
 `$ mkdir build`
 
