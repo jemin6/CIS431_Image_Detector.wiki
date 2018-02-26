@@ -20,7 +20,7 @@
 
 `$ git clone https://github.com/Itseez/opencv_contrib`
 
-**STEP 4)**  We only need tracking for this project, so just move 'tracking' directory from opencv_contrib directory to opencv directory 
+**STEP 4)**  We only need [tracking API](https://docs.opencv.org/3.0-beta/modules/tracking/doc/tracking.html) for this project, so just move 'tracking' directory from 'opencv_contrib/modules' directory to 'opencv/modules' directory 
 
 `$ cd opencv_contrib/modules`
 
