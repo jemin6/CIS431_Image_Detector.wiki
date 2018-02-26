@@ -7,6 +7,8 @@ which are the OpenCV's extra modules
 
 **STEP 2)** Install tracking API
 
+For our project, you only need to add 'tracking' 
+
 `cd opencv_contrib/modules` 
 
 `mv tracking/ ../../opencv/modules/`
