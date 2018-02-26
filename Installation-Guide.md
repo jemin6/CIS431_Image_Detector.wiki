@@ -1,10 +1,13 @@
 # To install OpenCV (For Mac OSX users) 
 
-## Using [Homebrew](https://brew.sh/) 
+## Using Homebrew
 
 **STEP 1)** If you don't have **Homebrew** installed, paste below at a Terminal prompt. 
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)`
+
+> more information is [here](https://brew.sh/)
+
 
 **STEP 2)** If **Homebrew** are installed, follow the steps below 
 
