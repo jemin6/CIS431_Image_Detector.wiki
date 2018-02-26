@@ -9,6 +9,7 @@
 > more information is [here](https://brew.sh/)
 
 
+
 **STEP 2)** If **Homebrew** are installed, follow the steps below 
 
 `$ brew install cmake`
