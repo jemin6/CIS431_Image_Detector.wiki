@@ -10,19 +10,23 @@
 
 
 
-**STEP 2)** If **Homebrew** are installed, follow the steps below 
+**STEP 2)** If **Homebrew** are installed, install cmake 
 
 `$ brew install cmake`
+
+**STEP 3)** Clone these repos 
 
 `$ git clone https://github.com/Itseez/opencv.git`
 
 `$ git clone https://github.com/Itseez/opencv_contrib`
 
-> We only need tracking for this project, so just move 'tracking' directory from opencv_contrib directory to opencv directory 
+**STEP 4)**  We only need tracking for this project, so just move 'tracking' directory from opencv_contrib directory to opencv directory 
 
 `$ cd opencv_contrib/modules`
 
 `$ mv tracking/ ../../opencv/modules/`
+
+**STEP 5)** Install OpenCV 
 
 `$ cd ../../opencv`
 
