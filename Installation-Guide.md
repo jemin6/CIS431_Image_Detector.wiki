@@ -10,16 +10,23 @@
 
 `$ brew install cmake`
 
-`$ git clone https://github.com/Itseez/opencv.git && cd opencv`
+`$ git clone https://github.com/Itseez/opencv.git`
+
+`$ git clone https://github.com/Itseez/opencv_contrib`
+
+`$ cd opencv`
 
 `$ mkdir build`
 
 `$ cd build`
 
-`$ cmake -G "Unix Makefiles" ..`
+`$ cmake -D CMAKE_BUILD_TYPE=RELEASE \ -D CMAKE_INSTALL_PREFIX=/usr/local \ -D WITH_TBB=ON \ -D BUILD_NEW_PYTHON_SUPPORT=ON \ -D WITH_V4L=ON \ -D WITH_OPENGL=ON \ -D INSTALL_C_EXAMPLES=OFF \ -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..`
 
-`$ make -j8`
+`$ make -j4`
 
 `$ sudo make install`
 
 If you have any problem installing let us know! 
+
+
+
