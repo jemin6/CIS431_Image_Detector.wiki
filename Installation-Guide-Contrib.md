@@ -21,8 +21,6 @@ which are the OpenCV's extra modules
       -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..
 `
 
-> Add -D WITH_QT=ON if needed.
-
 `make -j4`
 
 `sudo make install`
