@@ -18,7 +18,7 @@
 
 `$ git clone https://github.com/Itseez/opencv_contrib`
 
-> We only need tracking for this project, so just mv tracking from opencv_contrib dir
+> We only need tracking for this project, so just move 'tracking' directory from opencv_contrib directory to opencv directory 
 
 `$ cd opencv_contrib/modules`
 
