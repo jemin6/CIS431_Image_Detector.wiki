@@ -2,9 +2,11 @@
 which are the OpenCV's extra modules 
 
 **STEP 1)** Clone the repo 
+
 `git clone https://github.com/opencv/opencv_contrib.git`
 
 **STEP 2)** Install tracking API
+
 `cd opencv_contrib/modules` 
 
 `mv tracking/ ../../opencv/modules/`
@@ -18,8 +20,7 @@ which are the OpenCV's extra modules
       -D WITH_V4L=ON \
       -D WITH_OPENGL=ON \
       -D INSTALL_C_EXAMPLES=OFF \
-      -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..
-`
+      -D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib/modules ..`
 
 `make -j4`
 
