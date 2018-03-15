@@ -4,11 +4,13 @@ This page is to layout differences from our MVP of the project, our ideal outcom
 
 ## Minimum Viable Product (MVP) 
 
-Detecting one simple image from a video 
+- Splitting the video into single frames 
+- Training the model to detect one single image  
+- Tracking the time for how long the image appeared inside the video 
 
 ## Ideal 
 
-* Detect a static image/object from a video, and determine whether the given image belongs to the video 
-* Check how many frames the image was inside the video 
+- Detect a static image/object from a video, and determine whether the given image/object belongs to the video 
+- Make it into mobile application to access more conveniently
+- Make it accessible to the mobile camera to detect the object  
 
-## Final Product 
