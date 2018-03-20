@@ -14,7 +14,7 @@ You will need [OpenCV](https://opencv.org/) installed on your computer!
 If you are interested in the [History of Design](https://github.com/jemin6/CIS431_Image_Detector/wiki/History-of-Design)
 
 
-### Tutorial for the users
+### Tutorial for the User Guide for [classifier-training](https://github.com/jemin6/CIS431_Image_Detector/tree/master/Toolkit/classifier-training)
 Go check out [tutorial](https://github.com/jemin6/CIS431_Image_Detector/wiki/Guideline-for-User)
 
 ### Meeting Schedule 
