@@ -4,7 +4,9 @@ Start with the [README!](https://github.com/jemin6/CIS431_Image_Detector/blob/ma
 
 ### Requirement 
 You will need [OpenCV](https://opencv.org/) installed on your computer! 
-> If using **Mac OSX**, and need help on installation go to [Installation Guide!](https://github.com/jemin6/CIS431_Image_Detector/wiki/Installation-Guide)
+* If using **Mac OSX**, and need help on installation go to [Installation Guide!](https://github.com/jemin6/CIS431_Image_Detector/wiki/Installation-Guide)
+
+
 
 
 
